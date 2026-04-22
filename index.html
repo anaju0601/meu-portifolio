@@ -1,122 +1,149 @@
 <!DOCTYPE html>
-<html lang="pt=BR">
-
+<html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meu Portifólio</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="/imgs/favicon.ico" type="image/x-icon">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ana Júlia Morais Moreira | Portfólio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+  <div class="background-effect"></div>
 
-    <div class="particulas"></div>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container nav-content">
+      <h3>Portfólio</h3>
+      <ul>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </div>
+  </nav>
 
-    <header>
-        <nav>
-            <ul>
-                <li><a href="#inicio">Início</a></li>
-                <li><a href="#projetos">Projetos</a></li>
-                <li><a href="#contato">Contato</a></li>
-            </ul>
-        </nav>
-    </header>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container reveal">
+      <h1>Ana Júlia</h1>
 
-    <main id="inicio">
-        <section class="sobre">
-            <h2>Ana Júlia Morais Moreira</h2>
-            <div class="conteudo-sobre">
-                <img src="imgs/perfil.jpeg" alt="Minha foto de perfil">
-                <div class="texto-sobre">
-                    <p>Sou estudante de Ciência da Computação. Já criei projetos com HTML, CSS, FrameWork, SQLite,
-                        NoSQL, MySQL, Maui.NET em Xaml, Notion API e estou em busca de aprender mais.</p>
-                    <p>💡 Áreas de interesse: Front-end, Banco de dados, Mobile e automações.</p>
-                </div>
-            </div>
-        </section>
-    </main>
+      <h2><span id="typing"></span></h2>
 
-    <section id="projetos" class="projetos">
-        <div class="card">
-            <img src="imgs/cassandra.png" alt="Cassandra Imagem" class="card-img">
-            <h3> Cluster Cassandra</h3>
-            <p>Eu e meu grupo criamos um banco de dados com 3 nós no Docker utilizando a imagem Cassandra.</p>
-            <p><strong>Tecnologias:</strong> Docker</p>
-            <a class="botao" href="projetos/cluster-cassandra.html">🔗 Ver Projeto</a>
+      <p>Transformo ideias em projetos funcionais e bem construídos.</p>
+
+      <div class="buttons">
+        <a href="#projetos" class="btn primary">Ver Projetos</a>
+        <a href="#contato" class="btn secondary">Contato</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETOS -->
+  <section id="projetos" class="projetos">
+    <div class="container reveal">
+      <h2>Projetos</h2>
+
+      <div class="grid">
+
+        <!-- PROJETO 1 -->
+        <div class="card" tabindex="0" onclick="openModal({
+          title: 'ArtStore',
+          description: 'Mini e-commerce com carrinho dinâmico',
+          image: 'https://via.placeholder.com/600x300',
+          tech: ['React', 'CSS', 'JS'],
+          live: '#',
+          github: '#'
+        })">
+          <h3>ArtStore – Mini E-commerce de Artesanato</h3>
+          <p>
+            Sistema web de e-commerce para produtos artesanais, com carrinho dinâmico,
+            gerenciamento de estado utilizando React Context API e interface interativa.
+          </p>
+          <span>React • Vite • JS • CSS</span>
         </div>
 
-        <div class="card">
-            <img src="imgs/redis.png" alt="Redis Imagem" class="card-img">
-            <h3> Cluster Redis</h3>
-            <p>Eu e meu grupo criamos um banco de dados com 6 nós no Docker utilizando a imagem Redis.</p>
-            <a class="botao" href="projetos/cluster-redis.html">🔗 Ver Projeto</a>
+        <!-- PROJETO 2 -->
+        <div class="card" tabindex="0" onclick="openModal({
+          title: 'RE/MAX Manduca',
+          description: 'Landing page com integração EmailJS e foco em conversão de leads',
+          image: 'https://via.placeholder.com/600x300',
+          tech: ['HTML', 'CSS', 'JS'],
+          live: '#',
+          github: '#'
+        })">
+          <h3>Landing Page RE/MAX Manduca</h3>
+          <p>
+            Desenvolvimento de landing page institucional com integração de formulário utilizando EmailJS,
+            animações com IntersectionObserver e foco em experiência do usuário.
+          </p>
+          <span>HTML • CSS • JS • EmailJS</span>
         </div>
 
-        <div class="card">
-            <img src="imgs/mongodb.png" alt="" class="card-img">
-            <h3> Cluster MongoDB</h3>
-            <p>Eu e meu grupo criamos um banco de dados com 4 nós no Docker utilizando o MongoDB.</p>
-            <a class="botao" href="projetos/cluster-mongodb.html">🔗 Ver Projeto</a>
-        </div>
+      </div>
+    </div>
+  </section>
 
-        <div class="card">
-            <img src="imgs/cardapio-logo.png" alt="" class="card-img">
-            <h3> Cardápio Digital</h3>
-            <p>Site de cardápio digital com HTML, CSS e frameworks. CI/CD com GitHub Actions e deploy no Azure via Azure
-                for Students.</p>
-            <a class="botao" href="projetos/cardapio-digital.html">🔗 Ver Projeto</a>
-        </div>
+  <!-- SOBRE -->
+  <section id="sobre" class="sobre">
+    <div class="container reveal">
+      <h2>Sobre mim</h2>
+      <p>
+        Sou estudante de Ciência da Computação com foco em desenvolvimento web e mobile.
+        Gosto de criar soluções práticas, bem estruturadas e com boa experiência para o usuário.
+      </p>
+    </div>
+  </section>
 
-        <div class="card">
-            <img src="imgs/logotrans.png" alt="" class="card-img">
-            <h3> Cadastro de Veículos (Mobile)</h3>
-            <p>Aplicativo com banco de dados SQLite. Os dados inseridos em cada página são salvos e recuperados no cadastro final.</p>
-            <a class="botao" href="projetos/cadastro-veiculos.html">🔗 Ver Projeto</a>
-        </div>
+  <!-- HABILIDADES -->
+  <section class="habilidades">
+    <div class="container reveal">
+      <h2>Habilidades</h2>
+      <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Flutter</span>
+        <span>SQL</span>
+      </div>
+    </div>
+  </section>
 
-        <div class="card">
-            <img src="imgs/logotrans.png" alt="" class="card-img">
-            <h3> Controle de Gestões</h3>
-            <p>Daskboard automatizado de gestões desenvolvido para controle de imóveis para uma Imobiliaria.</p>
-            <a class="botao" href="projetos/controle-de-gestao.html">🔗 Ver Projeto</a>
-        </div>
-    </section>
+  <!-- CONTATO -->
+  <section id="contato" class="contato">
+    <div class="container reveal">
+      <h2>Contato</h2>
+      <p>Email: seuemail@email.com</p>
+      <p>GitHub: github.com/seuuser</p>
+    </div>
+  </section>
 
-    <section class="contato" id="contato">
-        <div class="container">
-            <h1>Entre em contato comigo</h1>
+  <!-- MODAL -->
+  <div class="modal" id="projectModal">
+    <div class="modal-content">
 
-            <div class="contato-conteudo">
-                <form class="form-contato" action="https://formsubmit.co/anajulia.mm06@gmail.com" method="POST">
-                    <input type="hidden" name="_captcha" value="false">
-                    <input type="hidden" name="_next" value="https://anaju0601.github.io/obrigado.html">
+      <span class="close">&times;</span>
 
-                    <label for="nome">Nome</label>
-                    <input type="text" id="nome" name="nome" required>
+      <h2 id="modalTitle"></h2>
 
-                    <label for="email">E-mail</label>
-                    <input type="email" id="email" name="email" required>
+      <div class="modal-media">
+        <img id="modalImage" src="" alt="">
+      </div>
 
-                    <label for="mensagem">Mensagem</label>
-                    <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+      <p id="modalDescription"></p>
 
-                    <button type="submit" class="botao">Enviar</button>
-                </form>
+      <div id="modalTech" class="tags"></div>
 
-                <div class="info-contato">
-                    <h2>Informações</h2>
-                    <p><strong>Telefone:</strong> (19) 98854-9593</p>
-                    <p><strong>E-mail:</strong> anajulia.mm06@gmail.com</p>
-                    <p><strong>Localização:</strong> Louveira - SP</p>
-                </div>
-            </div>
-        </div>
-    </section>
+      <div class="links">
+        <a id="modalLive" href="#" target="_blank">Ver projeto</a>
+        <a id="modalGithub" href="#" target="_blank">GitHub</a>
+      </div>
 
-    <footer>
-        <p>© 2025 - Ana Júlia Morais Moreira</p>
-    </footer>
+    </div>
+  </div>
+
+  <!-- JS (AGORA NO FINAL CORRETO) -->
+  <script src="script.js"></script>
+
 </body>
-
 </html>
